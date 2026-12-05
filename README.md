@@ -13,11 +13,11 @@ A public collection of legal research papers and essays in Traditional Chinese.
 - [閱讀全文](papers/從生前到死後_v1.1.0.md) · [Word 版](papers/從生前到死後_v1.1.0.docx) · [下載固定版本 Word](https://github.com/wylin5614/legal-research-and-writing/raw/refs/tags/v1.1.0/paper/%E5%BE%9E%E7%94%9F%E5%89%8D%E5%88%B0%E6%AD%BB%E5%BE%8C_v1.1.0.docx)
 - **作者與 AI 協作**　林琬瑩、GPT-6、GPT-6.2 Sol、GPT-6.2 Astra
 
-### 保羅哥到底表達了什麼？——從棒球算命與 Kregos 重新思考編輯著作的保護客體
+### 保羅哥到底表達了什麼？——編輯著作的創作性、選擇空間與保護範圍
 
 從章魚保羅的預測與美國 Kregos 判決出發，探討何時選擇客觀資料會表達編者的判斷，以及此種表達與操作方法的界線。
 
-- [閱讀全文](papers/保羅哥到底表達了什麼.md)
+- [閱讀全文（v1.1.0 修訂版）](papers/保羅哥到底表達了什麼_v1.1.0.md) · [初版](papers/保羅哥到底表達了什麼.md)
 - **作者與 AI 協作**　林琬瑩、ChatGPT（GPT-6.2，小晞）
 - **研究施工及文獻整理致謝**　Codex（GPT-6.2 Sol）
 
